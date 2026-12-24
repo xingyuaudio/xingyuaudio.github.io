@@ -19,3 +19,11 @@
 
 .portrait-card.research-illustration{display:block}
 .portrait-card.research-illustration img{width:100%;height:auto;object-fit:contain}
+
+@media screen and (min-width:901px){
+  .hero:has(> .research-illustration){grid-template-columns:minmax(0,1fr) 40%;column-gap:4%}
+}
+@media screen and (min-width:621px) and (max-width:900px){
+  .hero:has(> .research-illustration){grid-template-columns:1fr}
+  .hero > .research-illustration{width:min(100%,560px);justify-self:center;margin:0}
+}
