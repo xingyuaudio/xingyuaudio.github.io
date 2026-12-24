@@ -5,17 +5,21 @@ permalink: /
 nav: about
 redirect_from: [/about/, /about.html]
 ---
-<section class="hero" aria-labelledby="intro-title">
+<section aria-labelledby="intro-title">
+  <div class="hero research-hero">
   <div class="hero-copy">
     <p class="eyebrow">SPATIAL AUDIO · MACHINE LEARNING</p>
     <h1 id="intro-title">Xingyu Chen</h1>
     <p class="role">PhD Candidate <span>/</span> University of Technology Sydney</p>
+  </div>
+    <img src="/images/spatial-audio-412.png" alt="Spatial audio generation and understanding across source, environment and listener" width="1200" height="628">
+  </div>
+  <div class="hero-copy research-bio">
     <p class="intro">{{ site.data.profile.research_intro | escape }}</p>
     <p>{{ site.data.profile.research_statement | escape }}</p>
     {% include contact.html %}
     <div class="profile-links"><a class="button" href="{{ site.data.profile.scholar }}">Google Scholar <span aria-hidden="true">↗</span></a><a href="{{ site.data.profile.github }}">GitHub ↗</a><a href="{{ site.data.profile.linkedin }}">LinkedIn ↗</a><a href="{{ site.data.profile.institutional_profile }}">UTS profile ↗</a><a href="/cv/">CV →</a></div>
   </div>
-  <aside class="portrait-card research-illustration"><img src="/images/spatial-audio-412.png" alt="Spatial audio generation and understanding across source, environment and listener" width="1200" height="628"><div><span class="small-label">RESEARCH FOCUS</span><p>Learning to capture,<br>reconstruct, and generate sound.</p></div></aside>
 </section>
 <section class="section" aria-labelledby="research-title">
   <div class="section-heading"><h2 id="research-title">Research directions</h2><span class="section-note">Acoustics meets learning</span></div>

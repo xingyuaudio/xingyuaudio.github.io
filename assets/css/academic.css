@@ -17,13 +17,14 @@
 /* CV details share the same research and background data as the PDF. */
 .cv-bullets{padding-left:18px;margin:8px 0 14px;font-size:14px;color:var(--muted)}.cv-bullets li{margin-bottom:8px}.cv-row .cv-note{font-size:12px;color:var(--accent)}.cv-skill{font-size:14px;color:var(--muted)}.cv-skill strong{color:var(--ink)}.cv-publication-group{margin:26px 0 34px}.cv-publication-group>h3{color:var(--accent);font-size:17px}.cv-publication{padding:14px 0;border-bottom:1px solid var(--line);break-inside:avoid}.cv-publication h4{font-size:15px;line-height:1.5;margin:0 0 7px}.cv-publication h4 a{color:var(--ink)}.cv-publication .venue{margin-bottom:0}.cv-publication-type{font-style:normal;white-space:nowrap}@media(max-width:620px){.cv-bullets,.cv-skill{font-size:13px}.cv-publication h4{font-size:14px}}@media print{.cv-publications-section{break-before:page}}
 
-.portrait-card.research-illustration{display:block}
-.portrait-card.research-illustration img{width:100%;height:auto;object-fit:contain}
-
-@media screen and (min-width:901px){
-  .hero:has(> .research-illustration){grid-template-columns:minmax(0,1fr) 40%;column-gap:4%}
-}
-@media screen and (min-width:621px) and (max-width:900px){
-  .hero:has(> .research-illustration){grid-template-columns:1fr}
-  .hero > .research-illustration{width:min(100%,560px);justify-self:center;margin:0}
+.hero.research-hero{display:grid;align-items:center;grid-template-columns:44% 52%;gap:4%;padding:20px 0 26px}
+.research-hero h1{font-family:"Times New Roman",serif;font-size:clamp(50px,7vw,84px);letter-spacing:-.03em;white-space:nowrap}
+.research-hero .role{margin:0;font-size:clamp(13px,1.25vw,15px)}
+.research-hero .role span{padding:0 2px}
+.research-hero img{display:block;width:100%;height:auto;background:white;border:1px solid var(--line);border-radius:9px;padding:4px}
+.research-bio{padding-bottom:50px}
+.research-bio>p{text-wrap:pretty}
+@media(max-width:760px){
+  .hero.research-hero{display:flex;flex-direction:column;align-items:stretch;gap:20px}
+  .research-hero h1{font-size:clamp(40px,12vw,64px)}
 }
